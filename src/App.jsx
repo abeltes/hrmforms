@@ -1,9 +1,10 @@
 import './App.css'
 
-const button1option = "Form1";
-const button2option = "Form2";
-const button1logonUser = "ibamop";
-const button2logonUser = "spetses";
+const formsJnlp = "jnlps://apps.greenhill.local/forms/frmservlet?config=nemes&otherparams=gotoform=";
+const button1option = "HRMMNT_PARAMMOD";
+const button2option = "HRMMNT_MODBYFIELDS";
+const button1logonUser = "hrmsuser";
+const button2logonUser = "hrmsuser";
 
 const CONNECT_TIMEOUT = 10000;
 const SESSION_TIMEOUT = 3000;
@@ -65,7 +66,7 @@ async function handleButtonClick(option, logonUser) {
 
   // Step 3.1: Launch Oracle Forms application
   const url =
-    "jnlps://apps.greenhill.local/forms/frmservlet?config=nemes&otherparams=gotoform=" +
+    formsJnlp +
     encodeURIComponent(option) +
     "+jwt=" +
     encodeURIComponent(logonUser);
