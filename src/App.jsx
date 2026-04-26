@@ -1,11 +1,18 @@
 import './App.css'
 
-//const formsJnlp = "jnlps://apps.greenhill.local/forms/frmservlet?config=nemes&otherparams=gotoform=";
+
 const formsJnlp = "jnlps://apps.greenhill.local/forms/frmservlet?config=nemes";
 const button1option = "Form1";
 const button2option = "Form2";
 const button1logonUser = "ibamop";
 const button2logonUser = "ibamop";
+
+//const formsJnlp = "jnlp://hrms-web-aade.athens.intrasoft-intl.private/forms/frmservlet?config=hrmweb";
+//const button1option = "HRMMNT_PARAMMOD";
+//const button2option = "HRMMNT_MODBYFIELDS";
+//const button1logonUser = "hrmsuser";
+//const button2logonUser = "hrmsuser";
+
 
 const CONNECT_TIMEOUT = 20000;
 const SHORT_CONNECT_TIMEOUT = 1500;
